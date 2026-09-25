@@ -13,6 +13,8 @@ Usage: python3 check_feature_exports.py [wasm_dir]
 import struct
 import sys
 
+import utils.transport
+import utils.session
 # wasm file name -> exported function names its declared `default` Cargo
 # features are expected to compile in. Keep in sync with each contract's
 # Cargo.toml `[features] default = [...]` and docs/deployment-guide.md.
